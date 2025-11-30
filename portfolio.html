@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials — Matias Style</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: #000;
+      color: #d4ffd4;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #aaffaa;
+    }
+
+    p.lead {
+      text-align: center;
+      font-size: 16px;
+      color: #b0ffb0;
+      max-width: 700px;
+      margin: 0 auto 50px auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #0f0f0f;
+      border: 2px solid #b3ff00;
+      border-radius: 15px;
+      padding: 25px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #b3ff00;
+    }
+
+    .user {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .user img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 12px;
+      border: 2px solid #b3ff00;
+    }
+
+    .user h3 {
+      margin: 0;
+      font-size: 18px;
+      color: #baffba;
+    }
+
+    .user span {
+      font-size: 14px;
+      color: #88ff88;
+    }
+
+    .quote {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #d4ffd4;
+      margin: 12px 0;
+    }
+
+    .stars {
+      color: #b3ff00;
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      margin-top: 50px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background:#b3ff00;
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 0 15px #b3ff00;
+    }
+
+    .btn-secondary {
+      border: 2px solid #b3ff00;
+      color: #b3ff00;
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      background: #b3ff00;
+      color: #000;
+    }
+
+    @media(max-width: 400px){
+      h2 { font-size: 28px; }
+      .quote { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Happy Words From Happy Customers</h2>
+    <p class="lead">A selection of kind notes and feedback from people I had the pleasure to work with.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="user">
+          <img src="https://i.pravatar.cc/50?img=1" alt="Sophia Turner">
+          <div>
+            <h3>Sophia Turner</h3>
+            <span>Product Manager</span>
+          </div>
+        </div>
+        <p class="quote">Working with David was a game-changer. The UI he delivered improved our conversion rate and made the product feel premium.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <div class="card">
+        <div class="user">
+          <img src="https://i.pravatar.cc/50?img=2" alt="Liam Johnson">
+          <div>
+            <h3>Liam Johnson</h3>
+            <span>Founder, StartupX</span>
+          </div>
+        </div>
+        <p class="quote">Creative, fast, and professional. The portfolio site he built landed us 3 clients in the first week.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <div class="card">
+        <div class="user">
+          <img src="https://i.pravatar.cc/50?img=3" alt="Amelia Brown">
+          <div>
+            <h3>Amelia Brown</h3>
+            <span>UX Designer</span>
+          </div>
+        </div>
+        <p class="quote">Attention to detail and clean code. I learned a lot reviewing the project structure.</p>
+        <div class="stars">★★★★☆</div>
+      </div>
+
+      <div class="card">
+        <div class="user">
+          <img src="https://i.pravatar.cc/50?img=4" alt="Noah Wilson">
+          <div>
+            <h3>Noah Wilson</h3>
+            <span>CTO, TechWave</span>
+          </div>
+        </div>
+        <p class="quote">Delivered ahead of schedule and went above & beyond on polish. Highly recommended.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="#contact" class="btn btn-primary">Get in touch</a>
+      <a href="#portfolio" class="btn btn-secondary">See portfolio</a>
+    </div>
+  </div>
+</body>
+</html>
